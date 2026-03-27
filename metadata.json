@@ -1,0 +1,5 @@
+{
+  "name": "Temple Darshan Ticketing System",
+  "description": "A clean, minimal, production-ready college project for booking temple darshan slots with simulated payment and QR code generation.",
+  "requestFramePermissions": ["camera"]
+}
